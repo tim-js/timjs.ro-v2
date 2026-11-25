@@ -14,7 +14,7 @@ export default defineConfig({
   redirects: {
     "/meetup-feedback/": {
       status: 302,
-      destination: "https://tally.so/r/labN2V",
+      destination: "https://tally.so/r/peD8NB",
     },
     "/discord/": {
       status: 302,
