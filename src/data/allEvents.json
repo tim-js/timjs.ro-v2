@@ -2399,5 +2399,47 @@
       "A vague history of JavaScript (Szabo Zoltan)"
     ],
     "slides": [null, null]
+  },
+  {
+    "id": "22e3798e-0127-4dac-b48e-00c0995fb7ba",
+    "title": "tim.js meetup #111",
+    "dateTime": "2026-10-21T18:30:00+03:00",
+    "eventUrl": "https://luma.com/5gacjb2y",
+    "description": "Hi there, Javascripters! 👋\n\nDuring this 111th meetup, we’ll explore the challenges of using AI to make sense of proprietary company knowledge, alongside Solid’s 2.0 innovative async approach.\n\n**Venue:** Haufe Group Romania, Timișoara\n\n***\n\n**25,596 Search results and not one single answer...**\n\nby Teolin Codreanu\n\n\"Hey Claude/Codex/OtherAgentWithWeirdName, here's all my company files, all we ever worked on, all our Intellectual Property - dig into those and tell me something I should know...\" (... hmm, this should be safe, everybody's doing it, right?)\n\n***\n\n**Solid 2.0: Next-gen Async**\n\nby Victor Ionescu\n\nWith the rise of AI we keep saying that \"React is the last framework\", but innovation isn’t stopping in the web framework world. With 2.0 right around the corner, let’s look at how Solid tackles first class async and what this means in practice (with React-friendly examples).\n\n***\n\nWe're always looking for new speakers. [Apply here](https://yzunr6agkag.typeform.com/to/ehGtISsK) to speak at a future meetup. [Join us on Discord](https://discord.com/invite/fTYxvBeBHr).",
+    "photoAlbum": null,
+    "featuredEventPhoto": {
+      "thumbUrl": "timjs-meetup-111.png",
+      "standardUrl": "timjs-meetup-111.png",
+      "highResUrl": "timjs-meetup-111.png"
+    },
+    "talks": [
+      "25,596 Search results and not one single answer... (Teolin Codreanu)",
+      "Solid 2.0: Next-gen Async (Victor Ionescu)"
+    ],
+    "slides": [
+      null,
+      null
+    ]
+  },
+  {
+    "id": "b229f1ae-d559-42ee-86ad-e65cb246c08b",
+    "title": "tim.js meetup #112",
+    "dateTime": "2026-11-25T18:30:00+02:00",
+    "eventUrl": "https://luma.com/2xp9pxax",
+    "description": "Hi there, Javascripters! 👋\n\nFrom bringing 3D scenes to life with React to rethinking software engineering in the age of AI, this edition is all about exploring new tools, new possibilities, and what they mean for the way we build.\n\n**Venue:** DevPlant Cowork, Timișoara\n\n***\n\n**Beyond the DOM: 3D with React**\n\nby Aura-Maria Ardeleanu, Quality Assurance @ Netex Romania\n\nWhat happens when React is taken beyond the DOM and into the third dimension?\n\nStarting from a personal project that combines interests in science and software development, this presentation explores the technologies behind it (Three.js, React and React Three Fiber), introduces some basic 3D concepts and demonstrates how familiar React patterns can be used to create a 3D scene and bring it to life.\n\n***\n\n**Agentic Coding, Human Engineering**\n\nby Andrei Pfeiffer, Code Designer @ Smilecloud\n\nIn this talk, I'll share my personal view through the crystal ball on the possible futures of professional software development, by drawing parallels with the evolutionary phases of photography. This analysis examines how technical and engineering skills fit into the craft of building software in the era of agentic AI coding.\n\n***\n\nWe're always looking for new speakers. [Apply here](https://yzunr6agkag.typeform.com/to/ehGtISsK) to speak at a future meetup. [Join us on Discord](https://discord.com/invite/fTYxvBeBHr).",
+    "photoAlbum": null,
+    "featuredEventPhoto": {
+      "thumbUrl": "timjs-meetup-112.png",
+      "standardUrl": "timjs-meetup-112.png",
+      "highResUrl": "timjs-meetup-112.png"
+    },
+    "talks": [
+      "Beyond the DOM: 3D with React (Aura-Maria Ardeleanu)",
+      "Agentic Coding, Human Engineering (Andrei Pfeiffer)"
+    ],
+    "slides": [
+      null,
+      null
+    ]
   }
 ]
