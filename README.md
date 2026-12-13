@@ -18,7 +18,7 @@ git clone https://github.com/tim-js/timjs.ro-v2
 
 ### 2. Install Dependencies
 
-Use the Node version in `.nvmrc` (22.22.3). Astro requires Node 22.12.0 or
+Use the Node version in `.nvmrc` (22.24.0). Astro requires Node 22.23.4 or
 newer, and `.npmrc` enforces package engine requirements.
 
 ```bash
